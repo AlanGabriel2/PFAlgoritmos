@@ -51,8 +51,9 @@ públicos donde un individuo esté en representación del proyecto o comunidad.
 ## Aplicación
 
 Instancias de comportamiento abusivo, acosador o inaceptable pueden ser
-reportadas a los administradores de la comunidad responsables a través de
-**alansitoarteaga@gmail.com**. Todas las quejas serán evaluadas e investigadas de
+reportadas a los administradores de la comunidad responsables a través de un
+[reporte privado en GitHub](https://github.com/AlanGabriel2/PFAlgoritmos/security/advisories/new).
+Todas las quejas serán evaluadas e investigadas de
 manera pronta y justa.
 
 ## Atribución

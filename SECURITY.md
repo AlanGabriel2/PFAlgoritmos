@@ -16,7 +16,7 @@ Si encuentras un problema de seguridad (por ejemplo, en el manejo de archivos de
 guardado o de niveles JSON):
 
 1. **No** abras un *issue* público.
-2. Escribe de forma privada a **alansitoarteaga@gmail.com** con:
+2. Envía un [reporte privado desde GitHub](https://github.com/AlanGabriel2/PFAlgoritmos/security/advisories/new) con:
    - Una descripción del problema.
    - Pasos para reproducirlo.
    - El impacto potencial.

@@ -28,7 +28,10 @@ DUCK_FACTOR = 0.35         # atenuación de la música durante la pausa
 # Ganancia relativa por efecto (1.0 = volumen general). Para nivelar a oído
 # efectos de packs distintos sin editar los archivos.
 SFX_GAIN = {
-    "hit": 0.8,        # suena en cada bala conectada: mejor discreto
+    "hit": 1.0,        # suena en cada bala conectada; el archivo ya es discreto
+    "enemy_die_bug": 0.8,
+    "click": 0.85,
+    "pause": 0.85,
     "shoot": 0.55,     # dispara cada 0.25 s: es el efecto más frecuente del juego
     "enemy_shoot": 0.45,
     "miniboss_jump": 0.75,

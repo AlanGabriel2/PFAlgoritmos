@@ -1,7 +1,7 @@
 # Créditos de audio
 
-Todo el audio del juego proviene de packs gratuitos con licencias que no exigen
-atribución (CC0 o equivalente). Se acreditan de todas formas como cortesía.
+Todo el audio del juego proviene de packs publicados bajo CC0, que permite incluir los
+archivos en este repositorio. Se acreditan de todas formas como cortesía.
 
 ## Música
 
@@ -19,10 +19,18 @@ atribución (CC0 o equivalente). Se acreditan de todas formas como cortesía.
 
 ## Efectos de sonido
 
-- **Shapeforms Audio Free Sound Effects** — por *Shapeforms* (shapeforms.itch.io/shapeforms-audio-free-sfx),
-  gratuito para uso comercial sin atribución. Usado en: impactos, daño, UI y muertes de jefes.
+- **100 CC0 SFX** — por *rubberduck* (opengameart.org/content/100-cc0-sfx), CC0.
+  Usado en: impacto (`hit`, de `hit_03`), daño (`hurt`, de `slam_02`) y muerte del bug
+  (`enemy_die_bug`, de `noise_01`).
+- **50 CC0 Sci-Fi SFX** — por *rubberduck* (opengameart.org/content/50-cc0-sci-fi-sfx), CC0.
+  Usado en: pausa (`pause`, de `misc_12`).
+- **Sci-Fi Sounds** — por *Kenney* (opengameart.org/content/sci-fi-sounds), CC0.
+  Usado en: muerte del miniboss (`enemy_die_miniboss`, de `explosionCrunch_003`) y del jefe final
+  (`enemy_die_boss`, de `explosionCrunch_004`).
+- **Interface Sounds** — por *Kenney* (opengameart.org/content/interface-sounds), CC0.
+  Usado en: clic de menús (`click`, de `switch_002`).
 - **Kenney Digital Audio** — por *Kenney* (kenney.nl/assets/digital-audio), CC0.
-  Usado en: disparo del jugador.
+  Usado en: disparo del jugador (`shoot`) y desbloqueo (`unlock`).
 - **200 Free SFX** — por *Kronbits* (kronbits.itch.io/freesfx), CC0.
   Usado en: explosiones, electricidad, alarmas y derrota.
 - **Robot Voice Pack** — por *Cough-E* (opengameart.org/content/robot-voice-pack), CC0.
