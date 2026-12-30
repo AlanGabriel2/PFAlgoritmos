@@ -17,19 +17,19 @@ Entrar a una materia cuesta 1 de energía. Al descansar la recuperas y pasas al 
 La malla de Ingeniería en Sistemas de Información es un **grafo dirigido acíclico** con 59 materias y 54 prerrequisitos. El motor de [`dag_engine.py`](dag_engine.py) lo recorre para responder dos preguntas: qué puedes cursar ahora y cuál es el mínimo de semestres para terminar.
 
 ```mermaid
-flowchart LR
-    Malla["59 materias<br/>54 prerrequisitos"] --> Orden["Orden topológico<br/>(Kahn)"]
-    Orden --> DP["Programación dinámica<br/>camino más largo"]
-    DP --> Minimo["Mínimo teórico<br/>10 semestres"]
+flowchart TD
+    Malla["59 materias<br/>54 prerrequisitos"] --> Orden["Orden<br/>topológico"]
+    Orden --> DP["Camino<br/>más largo"]
+    DP --> Minimo["Mínimo:<br/>10 semestres"]
     DP --> DFS["Búsqueda en<br/>profundidad"]
-    DFS --> Rutas["8 rutas críticas<br/>23 materias"]
+    DFS --> Rutas["8 rutas<br/>críticas"]
 ```
 
 | Paso | Qué aporta al juego |
 | --- | --- |
-| **Orden topológico** | Procesa cada materia después de sus prerrequisitos. |
+| **Orden topológico (Kahn)** | Procesa cada materia después de sus prerrequisitos. |
 | **Camino más largo con programación dinámica** | Calcula el "tiempo récord" del marcador: ninguna ruta permite terminar en menos de 10 semestres. |
-| **Búsqueda en profundidad** | Encuentra las 8 rutas críticas y les da un color en el mapa. |
+| **Búsqueda en profundidad** | Encuentra las 8 rutas críticas, que suman 23 materias, y les da un color en el mapa. |
 | **Desbloqueo por prerrequisitos** | Abre una sala solo cuando todas las anteriores están aprobadas. La de titulación exige aprobar las otras 58. |
 
 ![Mapa del quinto semestre con materias aprobadas en verde, disponibles en crema y bloqueadas en gris. Las líneas de color marcan las rutas críticas.](media/mapa.webp)
