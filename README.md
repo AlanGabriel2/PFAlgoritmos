@@ -18,10 +18,10 @@ La malla de Ingeniería en Sistemas de Información es un **grafo dirigido acíc
 
 ```mermaid
 flowchart TD
-    Malla["59 materias<br/>54 prerrequisitos"] --> Orden["Orden<br/>topológico"]
+    Malla["Malla<br/>curricular"] --> Orden["Orden<br/>topológico"]
     Orden --> DP["Camino<br/>más largo"]
-    DP --> Minimo["Mínimo:<br/>10 semestres"]
     DP --> DFS["Búsqueda en<br/>profundidad"]
+    DP --> Minimo["Mínimo:<br/>10 semestres"]
     DFS --> Rutas["8 rutas<br/>críticas"]
 ```
 
